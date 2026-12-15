@@ -1,0 +1,8 @@
+War Sky 3D
+- project.godot: Godot project settings
+- Main.tscn: main scene
+- scripts/game.gd: world, camera, HUD, enemy spawning
+- scripts/plane.gd: player aircraft and shooting
+- scripts/enemy.gd: enemy aircraft AI
+- scripts/bullet.gd: projectile behavior
+- README_AR.md: Arabic setup and Android export guide
